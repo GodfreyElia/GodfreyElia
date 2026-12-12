@@ -30,7 +30,7 @@ Click to view projects
  
     * [Financial Ratio Data vs Non-transformed Data](https://github.com/GodfreyElia/Ratio-Data_V_Crude-Financaial-Data)
  
-* [Crypto Intelligence Dashboard](https://github.com/GodfreyElia/Crypto_Intelligence_dashboard)
+* [Crypto Intelligence Dashboard](https://godfreyelia.shinyapps.io/Live_data_dashboard/)
 * [Benchmarking Numerical Methods for Option Pricing](https://github.com/GodfreyElia/Option-pricing-_-numerical-methods)
 * [Portfolio Theory: Mean-Variance Optimisation](https://github.com/GodfreyElia/Portfolio_Theory)
 </details>
